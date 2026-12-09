@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bmk4ftjktsrnv"]
+
+[node name="WinScreen" type="Control" unique_id=1664868046]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1188458364]
+layout_mode = 0
+offset_right = 960.0
+offset_bottom = 640.0
+color = Color(0.1882353, 0.2784314, 0.36078432, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1628469539]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 267.0
+offset_right = 626.0
+offset_bottom = 354.0
+theme_override_font_sizes/font_size = 60
+text = "YOU WIN!"
+horizontal_alignment = 1
+vertical_alignment = 1
