@@ -1,4 +1,4 @@
-#Lab 4 - Obstacle Course
+# Lab 4 - Obstacle Course
 
 ## Controls
 - WASD or arrow keys: move
