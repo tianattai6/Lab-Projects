@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cxtc6bwkniswl"]
+
+[ext_resource type="Texture2D" uid="uid://cv7x05wo74532" path="res://Seashell.png" id="1_ng66g"]
+
+[node name="White Seashell" type="Node2D" unique_id=1217980064]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1066008324]
+position = Vector2(-56, -51)
+scale = Vector2(0.018655049, 0.019238012)
+texture = ExtResource("1_ng66g")

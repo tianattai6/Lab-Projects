@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://yttdc443mpui"]
+
+[ext_resource type="Texture2D" uid="uid://bxqep6ja8qgly" path="res://Crab.PNG" id="1_2c62f"]
+[ext_resource type="Texture2D" uid="uid://dalrtlxfk22tk" path="res://Seagull.PNG" id="2_gyfs4"]
+[ext_resource type="PackedScene" uid="uid://cxtc6bwkniswl" path="res://white_seashell.tscn" id="3_gyfs4"]
+
+[node name="Node2D" type="Node2D" unique_id=254800649]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1280509142]
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="Crab" type="Sprite2D" parent="." unique_id=1785534175]
+position = Vector2(753.99994, 429.99994)
+scale = Vector2(0.24877928, 0.24877928)
+texture = ExtResource("1_2c62f")
+
+[node name="Seagull" type="Sprite2D" parent="." unique_id=276631635]
+position = Vector2(960.99994, 320)
+scale = Vector2(0.22070313, 0.22070313)
+texture = ExtResource("2_gyfs4")
+
+[node name="Beach" type="Node2D" parent="." unique_id=1193873145]
+
+[node name="Seashell3" parent="Beach" unique_id=1217980064 instance=ExtResource("3_gyfs4")]
+position = Vector2(323, 600)
+
+[node name="Seashell2" parent="Beach" unique_id=230571183 instance=ExtResource("3_gyfs4")]
+position = Vector2(760, 598)
+
+[node name="Seashell" parent="Beach" unique_id=2823856 instance=ExtResource("3_gyfs4")]
+position = Vector2(1003, 604)
+
+[node name="Seashell" parent="." unique_id=388615775 instance=ExtResource("3_gyfs4")]
+position = Vector2(497, 564)
