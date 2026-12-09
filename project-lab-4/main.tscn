@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://e3ht2ulwnabm"]
 
+[ext_resource type="Script" uid="uid://b405jnnlalk33" path="res://goal_area.gd" id="1_0xm2m"]
 [ext_resource type="Script" uid="uid://b6esqkxaplw6y" path="res://player.gd" id="1_player"]
 
 [sub_resource type="Environment" id="Env_main"]
@@ -20,6 +21,9 @@ albedo_color = Color(0.24, 0.69, 0.63, 1)
 
 [sub_resource type="StandardMaterial3D" id="Mat_goal"]
 albedo_color = Color(1, 0.72, 0.24, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ot621"]
+size = Vector3(2.6, 1, 2.6)
 
 [sub_resource type="CapsuleShape3D" id="Shape_player"]
 radius = 0.4
@@ -112,6 +116,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.4, 0.06, -4.5)
 size = Vector3(2.6, 0.12, 2.6)
 material = SubResource("Mat_goal")
 
+[node name="GoalArea" type="Area3D" parent="Level/Goal" unique_id=1923434422]
+script = ExtResource("1_0xm2m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Level/Goal/GoalArea" unique_id=544272612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+shape = SubResource("BoxShape3D_ot621")
+
 [node name="Player" type="CharacterBody3D" parent="." unique_id=184248828]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.85, 5)
 script = ExtResource("1_player")
@@ -140,3 +151,5 @@ offset_bottom = 95.0
 theme_override_colors/font_color = Color(0.78, 0.86, 0.93, 1)
 theme_override_font_sizes/font_size = 20
 text = "Guide - WASD / Arrows: Move     Space: Jump     R: Reset     |     Reach the gold tile!"
+
+[connection signal="body_entered" from="Level/Goal/GoalArea" to="Level/Goal/GoalArea" method="_on_body_entered"]

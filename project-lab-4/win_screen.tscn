@@ -12,7 +12,7 @@ grow_vertical = 2
 layout_mode = 0
 offset_right = 960.0
 offset_bottom = 640.0
-color = Color(0.1882353, 0.2784314, 0.36078432, 1)
+color = Color(0.1589028, 0.27952468, 0.3891758, 1)
 
 [node name="Label" type="Label" parent="." unique_id=1628469539]
 layout_mode = 0

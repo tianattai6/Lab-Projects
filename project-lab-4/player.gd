@@ -4,7 +4,6 @@ extends CharacterBody3D
 @export var jump_velocity: float = 5.0
 
 var gravity: float = 9.8
-var finished = false
 
 func _physics_process(delta: float) -> void:
 	# Gravity and jumping.
@@ -34,8 +33,3 @@ func _physics_process(delta: float) -> void:
 		position = Vector3(-7.0, 0.85, 5.0)
 		velocity = Vector3.ZERO
 		
-func win():
-	if finished:
-		return
-	finished = true
-	get_tree().call_deferred("change_scene_to_file", "res://win_screen.tscn")
