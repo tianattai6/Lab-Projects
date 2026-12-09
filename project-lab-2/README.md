@@ -1,4 +1,4 @@
-# Lab 2 - Color Dash
+# Lab 2 - Color Square
 
 # Controls
 - Arrow keys: move the square.
