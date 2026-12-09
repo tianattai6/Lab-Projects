@@ -1,5 +1,5 @@
 # Lab 1 - Seagull & Crab
 
-# Scenes
+## Scenes
 - Main scene: seagull, crab, and seashell
 - Beach: all other seashells
